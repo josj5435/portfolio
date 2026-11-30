@@ -3,22 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="조성진의 다우오피스 모바일 앱 E2E 테스트 자동화 프로젝트. 구현 성과와 겪은 문제, 발견한 앱 버그를 소개합니다.">
+  <meta name="description" content="다우오피스 모바일 앱 E2E 테스트 자동화 프로젝트의 구현 성과, 테스트 화면과 버그 재현 영상을 소개합니다.">
   <meta name="theme-color" content="#f8f8f3">
   <title>다우오피스 모바일 앱 E2E 테스트 자동화 | 조성진</title>
   <link rel="icon" href="../assets/icon.png" type="image/png">
-  <link rel="stylesheet" href="../styles.css?v=5">
+  <link rel="stylesheet" href="../styles.css?v=7">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="../index.html?v=5" aria-label="포트폴리오 처음으로">
+      <a class="brand" href="../index.html?v=8" aria-label="포트폴리오 처음으로">
         <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
         <span>portfolio<span class="brand-period">.</span></span>
       </a>
       <nav aria-label="주 메뉴">
-        <a href="../index.html?v=5#projects">프로젝트 목록</a>
+        <a href="../index.html?v=8#projects">프로젝트 목록</a>
       </nav>
     </div>
   </header>
@@ -28,7 +28,11 @@
       <header class="detail-heading">
         <p class="eyebrow">다우기술 모바일개발팀 인턴</p>
         <h1 id="maestro-e2e-title">다우오피스 모바일 앱 E2E 테스트 자동화</h1>
-        <p class="experience-period"><time datetime="2026-07-06">2026.07.06</time>–<time datetime="2026-07-31">2026.07.31</time></p>
+        <div class="internship-proof">
+          <p class="experience-period"><time datetime="2026-07-06">2026.07.06</time>–<time datetime="2026-07-31">2026.07.31</time></p>
+          <a class="certificate-link" href="../assets/daouoffice/internship-certificate.pdf" aria-describedby="certificate-note">인턴 근무 확인서 (PDF)</a>
+          <span id="certificate-note">생년월일 가림</span>
+        </div>
       </header>
       <div class="project-overview">
         <div class="project-copy">
@@ -43,6 +47,7 @@
             <li>iOS</li>
           </ul>
           <div class="project-actions">
+            <a class="button button-secondary" href="#maestro-e2e-screens">테스트 화면 보기</a>
             <a class="button button-secondary" href="#maestro-e2e-challenges">문제와 해결 보기</a>
             <a class="button button-secondary" href="#maestro-e2e-bugs">발견한 버그 보기</a>
           </div>
@@ -61,6 +66,38 @@
           <p class="metrics-note">두 플랫폼 합산. 플랫폼별로 인증 23개, 메뉴 35개를 구현했습니다.</p>
         </div>
       </div>
+      <section class="project-section" id="maestro-e2e-screens" aria-labelledby="test-screens-title">
+        <h2 id="test-screens-title">테스트한 화면</h2>
+        <div class="screen-grid">
+          <figure class="screen-figure">
+            <a class="screen-image" href="../assets/daouoffice/server-address.png" aria-label="서버 주소 입력 화면 크게 보기">
+              <img src="../assets/daouoffice/server-address.png" width="430" height="891" alt="접속 주소 입력란과 비활성화된 로그인 버튼이 있는 화면" loading="lazy">
+            </a>
+            <figcaption>
+              <strong>서버 주소 입력</strong>
+              <span>접속 정보를 입력하고 로그인 화면으로 넘어가는 흐름입니다.</span>
+            </figcaption>
+          </figure>
+          <figure class="screen-figure">
+            <a class="screen-image" href="../assets/daouoffice/login-company.png" aria-label="로그인과 회사 선택 화면 크게 보기">
+              <img src="../assets/daouoffice/login-company.png" width="435" height="888" alt="회사 선택 메뉴와 계정·비밀번호 입력란이 있는 로그인 화면" loading="lazy">
+            </a>
+            <figcaption>
+              <strong>로그인과 회사 선택</strong>
+              <span>회사 목록에서 항목을 선택하고 계정 정보를 입력하는 화면입니다.</span>
+            </figcaption>
+          </figure>
+          <figure class="screen-figure">
+            <a class="screen-image" href="../assets/daouoffice/menu-favorites.png" aria-label="메뉴와 즐겨찾기 화면 크게 보기">
+              <img src="../assets/daouoffice/menu-favorites.png" width="432" height="891" alt="즐겨찾기와 전체 서비스 목록이 있는 앱 메뉴 화면" loading="lazy">
+            </a>
+            <figcaption>
+              <strong>메뉴와 즐겨찾기</strong>
+              <span>즐겨찾기와 하단 메뉴를 확인하고 편집하는 화면입니다.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
       <section class="project-section challenges" id="maestro-e2e-challenges">
         <h2>겪은 문제와 해결 방법</h2>
         <div class="case-grid challenge-list">
@@ -138,6 +175,15 @@
                 <dd>재진입 경로에서 모달이 중첩되면서 입력 포커스를 처리하는 시점이 겹치는 것을 원인으로 추정했습니다.</dd>
               </div>
             </dl>
+            <figure class="bug-demo">
+              <div class="demo-screen">
+                <video controls playsinline preload="none" width="428" height="890" poster="../assets/daouoffice/keyboard-focus-poster.png" aria-label="서버 주소 화면 재진입 후 키보드가 닫히는 버그 재현 영상">
+                  <source src="../assets/daouoffice/keyboard-focus.mp4" type="video/mp4">
+                  <a href="../assets/daouoffice/keyboard-focus.mp4">키보드 오류 재현 영상 열기</a>
+                </video>
+              </div>
+              <figcaption>주소 화면에 다시 들어가 입력란을 누르면 키보드가 유지되지 않습니다.</figcaption>
+            </figure>
           </div>
           <div class="case-card">
             <p class="bug-platform">Android · iOS</p>
@@ -156,6 +202,15 @@
                 <dd>이 케이스를 의도적 실패로 유지하고, 여러 테스트를 이어 실행할 때 마지막에 배치해 앞선 검증을 마칠 수 있게 했습니다.</dd>
               </div>
             </dl>
+            <figure class="bug-demo">
+              <div class="demo-screen">
+                <video controls playsinline preload="none" width="428" height="890" poster="../assets/daouoffice/validation-message-poster.png" aria-label="서버 주소 오류 문구가 남는 버그 재현 영상">
+                  <source src="../assets/daouoffice/validation-message.mp4" type="video/mp4">
+                  <a href="../assets/daouoffice/validation-message.mp4">오류 문구 재현 영상 열기</a>
+                </video>
+              </div>
+              <figcaption>키보드를 닫은 뒤에도 오류 문구가 남고, 주소 값을 수정하면 지워집니다.</figcaption>
+            </figure>
           </div>
         </div>
       </section>
@@ -164,7 +219,7 @@
 
   <footer class="wrap site-footer">
     <p>조성진 · 개발 포트폴리오</p>
-    <a href="../index.html?v=5#projects">프로젝트 목록으로</a>
+    <a href="../index.html?v=8#projects">프로젝트 목록으로</a>
   </footer>
 </body>
 </html>
