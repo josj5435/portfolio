@@ -4,8 +4,8 @@
 
 ## 내용 수정
 
-- 소개 문구, 인턴십 정보, 프로젝트는 `portfolio.js`에서 수정합니다.
-- 사진을 바꾸려면 `assets/profile.jpg`를 교체하고 `index.html`에 이미지의 크기를 입력합니다.
+- 소개 문구, 인턴십 정보, 프로젝트는 `index.html`에서 수정합니다.
+- 사진을 바꾸려면 `assets/profile.jpg`를 교체합니다. 사진 비율이 달라지면 `index.html`의 이미지 크기도 조정합니다.
 - 검색 결과에 쓰이는 제목과 설명은 `index.html`에 있습니다.
 
 ## GitHub Pages
