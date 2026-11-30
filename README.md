@@ -4,7 +4,8 @@
 
 ## 내용 수정
 
-- 소개 문구, 인턴십 정보, 프로젝트는 `index.html`에서 수정합니다.
+- 자기소개, 기술 스택, 프로젝트 카드는 `index.html`에서 수정합니다.
+- 다우오피스 프로젝트 상세는 `projects/daouoffice.html`에서 수정합니다.
 - 사진을 바꾸려면 `assets/profile.jpg`를 교체합니다. 사진 비율이 달라지면 `index.html`의 이미지 크기도 조정합니다.
 - 검색 결과에 쓰이는 제목과 설명은 `index.html`에 있습니다.
 

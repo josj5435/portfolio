@@ -3,8 +3,13 @@ const categories = [...new Set(projects.map((project) => project.dataset.categor
 
 if (projects.length === 0 && (document.getElementById("project-template") || document.getElementById("project-detail"))) {
   const update = document.createElement("script");
-  update.src = "./portfolio.js?v=4";
+  update.src = "./portfolio.js?v=5";
   document.head.append(update);
+} else if (
+  ["#maestro-e2e-challenges", "#maestro-e2e-bugs"].includes(window.location.hash) &&
+  !document.getElementById(window.location.hash.slice(1))
+) {
+  window.location.replace("./projects/daouoffice.html" + window.location.hash);
 } else if (categories.length > 1) {
   const filters = document.querySelector("#filters");
   const results = document.querySelector("#project-results");
