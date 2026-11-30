@@ -162,7 +162,7 @@ h2 { font-size: clamp(2rem, 3.6vw, 3rem); }
   word-break: keep-all;
 }
 
-.project-actions, .tags, .filters, .profile-stack {
+.project-actions, .tags, .filters {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -172,13 +172,26 @@ h2 { font-size: clamp(2rem, 3.6vw, 3rem); }
 .profile-stack {
   grid-area: stack;
   margin-top: 0.35rem;
-  gap: 0.55rem 0.75rem;
 }
 
 .profile-stack h2 {
   font-size: 0.9rem;
   font-weight: 750;
   letter-spacing: normal;
+}
+
+.profile-stack dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem 1.1rem;
+  margin-top: 0.55rem;
+}
+
+.profile-stack dt {
+  margin-bottom: 0.3rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 650;
 }
 
 .profile-stack .tags { margin: 0; }
