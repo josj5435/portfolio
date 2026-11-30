@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="개발자 포트폴리오. 주요 프로젝트와 기술, 작업 방식을 소개합니다.">
+  <meta name="theme-color" content="#f8f8f3">
+  <title>josj5435 | 개발자 포트폴리오</title>
+  <link rel="icon" href="./assets/icon.png" type="image/png">
+  <link rel="preload" href="./assets/pretendard-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./portfolio.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="포트폴리오 처음으로">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>portfolio<span class="brand-period">.</span></span>
+      </a>
+      <nav aria-label="주 메뉴">
+        <a href="#projects">프로젝트</a>
+        <a href="#about">소개</a>
+        <a href="#contact">연락처</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span>개발자 포트폴리오</span>
+          <span id="sample-label" class="sample-label" hidden>예시</span>
+        </p>
+        <h1 id="hero-title">
+          <span id="headline">좋은 코드는</span>
+          <span id="headline-accent" class="hero-accent">좋은 경험이 됩니다.</span>
+        </h1>
+        <p id="introduction" class="hero-intro"></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">프로젝트 보기</a>
+          <a class="button button-secondary" id="hero-secondary" href="#about">소개 보기</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="./assets/hero.webp" width="960" height="960" alt="" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="work-section" id="projects" aria-labelledby="projects-title">
+      <div class="section-top">
+        <div>
+          <h2 id="projects-title">주요 프로젝트</h2>
+          <p class="section-desc">만들면서 풀어낸 문제와 그 과정입니다.</p>
+        </div>
+        <div id="filters" class="filters" role="group" aria-label="프로젝트 분류" hidden></div>
+      </div>
+      <p id="project-results" class="visually-hidden" role="status"></p>
+      <div class="project-grid" id="project-list"></div>
+      <p class="empty-state" id="project-empty" hidden>소개할 프로젝트를 준비 중입니다.</p>
+      <noscript><p class="empty-state">프로젝트와 소개를 보려면 JavaScript를 켜 주세요.</p></noscript>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="about-copy">
+        <p class="eyebrow">소개</p>
+        <h2 id="about-title">작업 방식</h2>
+        <div id="about-text" class="about-text"></div>
+      </div>
+      <div class="skills" id="skills"></div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow">연락처</p>
+        <h2 id="contact-title">함께 만들고 싶은 것이 있나요?</h2>
+        <p id="contact-caption"></p>
+      </div>
+      <div id="contact-links" class="contact-links" hidden></div>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <p id="footer-credit">개발자 포트폴리오</p>
+    <a href="#top">맨 위로</a>
+  </footer>
+
+  <template id="cover-notes">
+    <div class="notes-art" aria-hidden="true">
+      <div class="notes-window">
+        <div class="notes-sidebar">
+          <strong><span class="notes-orbit"></span>Orbit</strong>
+          <span>Workspace</span>
+          <span class="notes-active">Daily notes</span>
+          <span>Saved ideas</span>
+        </div>
+        <div class="notes-main">
+          <span>WORKSPACE</span>
+          <strong>Daily notes</strong>
+          <div class="notes-slip"><b>Things to explore</b><i></i><i></i></div>
+          <div class="notes-slip"><b>Build log</b><i></i></div>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <template id="cover-transit">
+    <div class="map-art" aria-hidden="true">
+      <div class="map-window">
+        <div class="map-label"><b>Transit Seoul</b><span>Explore the network</span></div>
+        <div class="map-river"></div>
+        <div class="map-route map-route-green"></div>
+        <div class="map-route map-route-blue"></div>
+        <div class="map-station station-a"></div>
+        <div class="map-station station-b"></div>
+        <div class="map-station station-c"></div>
+        <div class="map-station station-d"></div>
+        <div class="map-zoom">+</div>
+      </div>
+    </div>
+  </template>
+
+  <template id="cover-cli">
+    <div class="terminal-art" aria-hidden="true">
+      <div class="terminal-window">
+        <div class="terminal-bar"><i></i><i></i><i></i><span>patch — terminal</span></div>
+        <div class="terminal-body">
+          <p><b>❯</b> patch check</p>
+          <p class="terminal-muted">Checking staged files…</p>
+          <p><em>✓</em> Formatting</p>
+          <p><em>✓</em> Commit message</p>
+          <p><b>❯</b> <span class="terminal-cursor"></span></p>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <dialog id="project-detail" aria-labelledby="detail-title">
+    <div class="dialog-content">
+      <form method="dialog" class="dialog-close">
+        <button type="submit" aria-label="프로젝트 상세 닫기" autofocus>×</button>
+      </form>
+      <p class="eyebrow" id="detail-category"></p>
+      <h2 id="detail-title"></h2>
+      <p class="detail-summary" id="detail-summary"></p>
+      <dl class="detail-facts" id="detail-facts"></dl>
+      <ul class="tags" id="detail-tags" aria-label="사용 기술"></ul>
+      <div class="detail-links" id="detail-links" hidden></div>
+    </div>
+  </dialog>
+</body>
+</html>
