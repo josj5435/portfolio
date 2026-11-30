@@ -1,7 +1,11 @@
 const projects = Array.from(document.querySelectorAll("#project-list .project[data-category]"));
 const categories = [...new Set(projects.map((project) => project.dataset.category))];
 
-if (categories.length > 1) {
+if (projects.length === 0 && (document.getElementById("project-template") || document.getElementById("project-detail"))) {
+  const update = document.createElement("script");
+  update.src = "./portfolio.js?v=4";
+  document.head.append(update);
+} else if (categories.length > 1) {
   const filters = document.querySelector("#filters");
   const results = document.querySelector("#project-results");
   const options = [null, ...categories];

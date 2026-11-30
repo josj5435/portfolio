@@ -117,8 +117,8 @@ nav a:hover, .site-footer a:hover { color: var(--blue); }
   grid-template-columns: max-content minmax(0, 42rem);
   align-items: start;
   column-gap: clamp(1.25rem, 3vw, 2.25rem);
-  row-gap: 0.7rem;
-  padding-block: clamp(1.65rem, 3.8vw, 3rem);
+  row-gap: 0.55rem;
+  padding-block: clamp(1.2rem, 2.8vw, 2rem);
 }
 
 .hero-identity { grid-area: identity; }
@@ -153,7 +153,7 @@ h1, h2, .project-title, .project-section h4 {
   overflow-wrap: anywhere;
 }
 
-h1 { font-size: clamp(2.5rem, 4.8vw, 4.25rem); }
+h1 { font-size: clamp(2.25rem, 4vw, 3.5rem); }
 h2 { font-size: clamp(2rem, 3.6vw, 3rem); }
 
 .hero-intro {
@@ -193,7 +193,7 @@ h2 { font-size: clamp(2rem, 3.6vw, 3rem); }
 
 .profile-photo {
   grid-area: photo;
-  width: clamp(5rem, 9vw, 6.5rem);
+  width: 48px;
   height: auto;
   border: 1px solid var(--line);
   border-radius: 0.65rem;
@@ -204,6 +204,8 @@ h2 { font-size: clamp(2rem, 3.6vw, 3rem); }
   border-top: 1px solid var(--line);
   padding-block: 2rem 3.5rem;
 }
+
+.work-section { padding-top: 1.35rem; }
 
 .section-top {
   display: flex;
@@ -381,7 +383,7 @@ h2 { font-size: clamp(2rem, 3.6vw, 3rem); }
     row-gap: 0.75rem;
   }
   .hero-identity { align-self: center; }
-  .profile-photo { width: 4.25rem; }
+  .profile-photo { width: 40px; }
   .work-section, .about-section { padding-block: 1.45rem 2.5rem; }
   .section-top { margin-bottom: 0.9rem; }
   .case-grid, .about-section { grid-template-columns: 1fr; }
