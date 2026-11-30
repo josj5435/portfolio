@@ -338,7 +338,24 @@ h2 { font-size: clamp(2rem, 3.6vw, 3rem); }
 }
 
 .certificate-link:hover { border-color: var(--blue); }
-.internship-proof span { color: var(--muted); font-size: 0.875rem; }
+
+.certificate-image {
+  width: min(100%, 33rem);
+  margin: 0;
+}
+
+.certificate-image img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.certificate-image figcaption {
+  margin-top: 0.55rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
 
 .project-overview {
   display: grid;
@@ -442,12 +459,70 @@ h2 { font-size: clamp(2rem, 3.6vw, 3rem); }
 }
 
 .screen-image:hover { background: #e5e9fc; }
+.screen-image[aria-haspopup="dialog"] { cursor: zoom-in; }
 
 .screen-image img {
   width: auto;
   height: clamp(13rem, 27vw, 19rem);
   object-fit: contain;
 }
+
+.screen-preview {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 3.75rem 1rem 1rem;
+  border: 0;
+  background: transparent;
+  cursor: zoom-out;
+}
+
+.screen-preview[open] {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+}
+
+html:has(.screen-preview[open]) {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}
+
+.screen-preview::backdrop { background: #141824d9; }
+
+.screen-preview img {
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 0.6rem;
+  cursor: default;
+}
+
+.screen-preview form {
+  position: absolute;
+  inset: 0.65rem 0.9rem auto auto;
+  margin: 0;
+}
+
+.screen-preview button {
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
+  padding: 0;
+  border: 1px solid #ffffff6b;
+  border-radius: 50%;
+  background: #202435;
+  color: var(--white);
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.screen-preview button:focus-visible { outline-color: var(--white); }
 
 .screen-figure figcaption strong { display: block; }
 .screen-figure figcaption span, .bug-demo figcaption {

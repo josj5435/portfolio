@@ -7,18 +7,19 @@
   <meta name="theme-color" content="#f8f8f3">
   <title>다우오피스 모바일 앱 E2E 테스트 자동화 | 조성진</title>
   <link rel="icon" href="../assets/icon.png" type="image/png">
-  <link rel="stylesheet" href="../styles.css?v=7">
+  <link rel="stylesheet" href="../styles.css?v=8">
+  <script src="../screen-preview.js" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="../index.html?v=8" aria-label="포트폴리오 처음으로">
+      <a class="brand" href="../index.html?v=9" aria-label="포트폴리오 처음으로">
         <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
         <span>portfolio<span class="brand-period">.</span></span>
       </a>
       <nav aria-label="주 메뉴">
-        <a href="../index.html?v=8#projects">프로젝트 목록</a>
+        <a href="../index.html?v=9#projects">프로젝트 목록</a>
       </nav>
     </div>
   </header>
@@ -30,8 +31,7 @@
         <h1 id="maestro-e2e-title">다우오피스 모바일 앱 E2E 테스트 자동화</h1>
         <div class="internship-proof">
           <p class="experience-period"><time datetime="2026-07-06">2026.07.06</time>–<time datetime="2026-07-31">2026.07.31</time></p>
-          <a class="certificate-link" href="../assets/daouoffice/internship-certificate.pdf" aria-describedby="certificate-note">인턴 근무 확인서 (PDF)</a>
-          <span id="certificate-note">생년월일 가림</span>
+          <a class="certificate-link" href="#internship-certificate">인턴 근무 확인서 보기</a>
         </div>
       </header>
       <div class="project-overview">
@@ -214,12 +214,25 @@
           </div>
         </div>
       </section>
+      <section class="project-section" id="internship-certificate" aria-labelledby="certificate-title">
+        <h2 id="certificate-title">인턴 근무 확인서</h2>
+        <figure class="certificate-image">
+          <img src="../assets/daouoffice/internship-certificate.webp" width="1191" height="1685" alt="다우기술 모바일개발팀 인턴 근무 확인서. 조성진, 2026년 7월 6일부터 7월 31일까지 근무." loading="lazy">
+          <figcaption>생년월일 가림</figcaption>
+        </figure>
+      </section>
     </article>
   </main>
 
   <footer class="wrap site-footer">
     <p>조성진 · 개발 포트폴리오</p>
-    <a href="../index.html?v=8#projects">프로젝트 목록으로</a>
+    <a href="../index.html?v=9#projects">프로젝트 목록으로</a>
   </footer>
+
+  <dialog id="screen-preview" class="screen-preview" aria-label="테스트 화면 확대">
+    <form method="dialog">
+      <button type="submit" aria-label="확대 닫기" autofocus>×</button>
+    </form>
+  </dialog>
 </body>
 </html>
